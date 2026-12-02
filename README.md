@@ -1,4 +1,14 @@
-# scVelo Exploratory Analysis of Pancreas and Dentategyrus Datasets
+# RNA velocity in developmental pancreas and dentate gyrus
+
+**Python · scVelo · Scanpy · dynamical modeling**
+
+| Standard pancreas velocity | Dynamical pancreas latent time |
+| --- | --- |
+| ![Standard velocity](figures/scvelo__pancreas_standard_stream.png) | ![Latent time](figures/scvelo__04_latent_time.png) |
+
+[Open the analysis notebook](scvelo_pancreas_dentategyrus_analysis.ipynb) · [Browse all figures](figures/)
+
+RNA velocity estimates transcriptional dynamics from spliced and unspliced RNA; the inferred directions and latent time are model-dependent and should not be interpreted as directly observed lineage tracing.
 
 This project is an exploratory single cell RNA velocity analysis using **scVelo** on two built in developmental datasets: **pancreas** and **dentategyrus**. The goal was not to claim a novel biological discovery, but to understand how RNA velocity, dynamical modeling, latent time, and gene level phase portraits can be used to interpret developmental progression in single cell data.
 
