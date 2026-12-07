@@ -8,7 +8,7 @@
 
 [Open the analysis notebook](scvelo_pancreas_dentategyrus_analysis.ipynb) · [Browse all figures](figures/)
 
-RNA velocity estimates transcriptional dynamics from spliced and unspliced RNA; the inferred directions and latent time are model-dependent and should not be interpreted as directly observed lineage tracing.
+I use spliced and unspliced RNA to estimate velocity and latent time. These are predictions from the model, so they help interpret developmental progression but do not directly track individual cells.
 
 This project is an exploratory single cell RNA velocity analysis using **scVelo** on two built in developmental datasets: **pancreas** and **dentategyrus**. The goal was not to claim a novel biological discovery, but to understand how RNA velocity, dynamical modeling, latent time, and gene level phase portraits can be used to interpret developmental progression in single cell data.
 
@@ -56,8 +56,8 @@ The notebook generates:
 - qualitative interpretation summary table
 
 ## Files
-- `scvelo_pancreas_dentategyrus_analysis.ipynb` : cleaned analysis notebook
-- `figures/` : saved figures used for reporting and GitHub presentation
+- `scvelo_pancreas_dentategyrus_analysis.ipynb` : RNA velocity analysis notebook
+- `figures/` : figures from the analysis
 
 ## Methods overview
 The main workflow includes:
